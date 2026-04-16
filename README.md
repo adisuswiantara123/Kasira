@@ -216,7 +216,7 @@ php artisan view:cache
 
 *Untuk keperluan portofolio pengembangan web*
 
-[![GitHub](https://img.shields.io/badge/GitHub-@adisu-181717?style=flat-square&logo=github)](https://github.com/adisuswiantara123)
+[![GitHub](https://img.shields.io/badge/GitHub-@adisuswiantara123-181717?style=flat-square&logo=github)](https://github.com/adisuswiantara123)
 
 ---
 
